@@ -1,0 +1,95 @@
+{
+  "tanks": [
+    {
+      "barcode": "12345",
+      "firstName": "eesaer",
+      "lastName": "ewaraew",
+      "location": "ED",
+      "expirationDate": "2025-12-31",
+      "currentLevel": 100,
+      "lastUpdated": "2026-01-28T14:50:07.726Z"
+    },
+    {
+      "barcode": "333",
+      "firstName": "3ewq",
+      "lastName": "afasfd",
+      "location": "ED",
+      "expirationDate": "2025-12-31",
+      "currentLevel": 75,
+      "lastUpdated": "2026-01-28T14:50:40.975Z"
+    }
+  ],
+  "logs": [
+    {
+      "barcode": "12345",
+      "action": "REGISTER",
+      "staffName": "Mike",
+      "location": "ED",
+      "oxygenLevel": 100,
+      "timestamp": "2025-12-31T12:53:33.815Z",
+      "id": 1
+    },
+    {
+      "barcode": "12345",
+      "action": "UPDATE",
+      "staffName": "Dr. Test",
+      "location": "ED",
+      "oxygenLevel": 100,
+      "timestamp": "2025-12-31T13:06:38.691Z",
+      "id": 2
+    },
+    {
+      "barcode": "333",
+      "action": "REGISTER",
+      "staffName": "Dr. Test",
+      "location": "General",
+      "oxygenLevel": 75,
+      "timestamp": "2025-12-31T13:06:53.651Z",
+      "id": 3
+    },
+    {
+      "barcode": "333",
+      "action": "CHECK_IN",
+      "staffName": "Nathan O",
+      "location": "General",
+      "oxygenLevel": 75,
+      "timestamp": "2026-01-28T14:49:53.940Z",
+      "id": 4
+    },
+    {
+      "barcode": "12345",
+      "action": "CHECK_IN",
+      "staffName": "Nathan O",
+      "location": "ED",
+      "oxygenLevel": 100,
+      "timestamp": "2026-01-28T14:50:07.726Z",
+      "id": 5
+    },
+    {
+      "barcode": "333",
+      "action": "CHECK_OUT",
+      "staffName": "Nathan O",
+      "location": "General",
+      "oxygenLevel": 75,
+      "timestamp": "2026-01-28T14:50:29.104Z",
+      "id": 6
+    },
+    {
+      "barcode": "333",
+      "action": "MOVE",
+      "staffName": "Nathan O",
+      "location": "ED",
+      "oxygenLevel": 75,
+      "timestamp": "2026-01-28T14:50:40.975Z",
+      "id": 7
+    }
+  ],
+  "users": [
+    {
+      "username": "nate oliver",
+      "password": "$2b$10$aMsBNTiZRmgpvDkTrC/0seFSYps2fROIIvXKmB5b8TKggmxKZGyLq",
+      "staffName": "Nathan O",
+      "role": "staff"
+    }
+  ]
+}
